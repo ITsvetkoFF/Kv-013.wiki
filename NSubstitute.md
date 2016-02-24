@@ -10,5 +10,7 @@ The easiest way to get started is by installing the available NuGet packages
 
 # Useful links
 [Documentation](http://nsubstitute.github.io/help.html)
+
 [Getting started](http://nsubstitute.github.io/help/getting-started/)
+
 [NSub on Github](https://github.com/nsubstitute/NSubstitute)
