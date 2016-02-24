@@ -10,8 +10,7 @@ public void GetReturnsProductWithSameId()
 {
     // Arrange
     var mockRepository = new Mock<IProductRepository>();
-    mockRepository.Setup(x => x.GetById(42)) //replace method from controller to avoid integration testing
-        .Returns(new Product { Id = 42 });
+    mockRepository.Setup(x => x.GetById(42)) //replace method from controller to avoid integration testing.Returns(new Product { Id = 42 });
     var controller = new Products2Controller(mockRepository.Object);
 
     // Act
