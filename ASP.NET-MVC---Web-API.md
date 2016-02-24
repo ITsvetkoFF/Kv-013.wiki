@@ -6,4 +6,5 @@ ASP.NET Web API is a framework for building and consuming HTTP services that can
 
 # Useful links
 
-
+* <http://www.asp.net/mvc>
+* <http://www.w3schools.com/aspnet/mvc_intro.asp>
