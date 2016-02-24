@@ -3,7 +3,6 @@ Simple Injector is an easy-to-use Dependency Injection (DI) library for .NET 4+ 
 Simple Injector has a carefully selected set of features in its core library to support many advanced scenarios. Simple Injector has been designed to run in partial/medium trust. Simple Injector supports code based configuration and comes with built-in diagnostics services for identifying many common configuration problems.
 
 # Install
-The easiest way to get started is by installing the available NuGet packages
 > Install-Package SimpleInjector
 
 # Useful links
