@@ -4,9 +4,8 @@ xUnit.net unit testing tool for the .NET Framework.xUnit.net includes support fo
 
 ***
 
-
-[Fact]
-
+# Example
+`[Fact]
 public void GetReturnsProductWithSameId()
 {
     // Arrange
@@ -24,6 +23,7 @@ public void GetReturnsProductWithSameId()
     Assert.IsNotNull(contentResult.Content);
     Assert.AreEqual(42, contentResult.Content.Id);
 }
+`
 
 route testing example: http://www.strathweb.com/2012/08/testing-routes-in-asp-net-web-api/
 mock using examples: https://github.com/Moq/moq4/wiki/Quickstart
