@@ -5,6 +5,7 @@ It is an attempt to satisfy our craving for a mocking library with a succinct sy
 
 Perfect for those new to testing, and for others who would just like to to get their tests written with less noise and fewer lambdas.
 # Install
+Run the following command in the Package Manager Console
 > Install-Package NSubstitute
 
 # Useful links
