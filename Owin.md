@@ -29,3 +29,7 @@ The stack consists of the following layers:
 ```
 https://msdn.microsoft.com/en-us/magazine/dn451439.aspx
 ```
+## Use OWIN to Self-Host ASP.NET Web API 2:
+```
+http://www.asp.net/web-api/overview/hosting-aspnet-web-api/use-owin-to-self-host-web-api
+```
