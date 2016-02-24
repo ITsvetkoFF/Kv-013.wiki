@@ -1,6 +1,10 @@
 xUnit.net unit testing tool for the .NET Framework.xUnit.net includes support for two different major types of unit tests: facts and theories. When describing the difference between facts and theories, we like to say:
 **Facts** are tests which are always true. They test invariant conditions.
 **Theories** are tests which are only true for a particular set of data. 
+
+***
+
+
 [Fact]
 
 public void GetReturnsProductWithSameId()
@@ -9,7 +13,6 @@ public void GetReturnsProductWithSameId()
     var mockRepository = new Mock<IProductRepository>();
     mockRepository.Setup(x => x.GetById(42)) //replace method from controller to avoid integration testing
         .Returns(new Product { Id = 42 });
-
     var controller = new Products2Controller(mockRepository.Object);
 
     // Act
