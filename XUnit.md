@@ -16,15 +16,15 @@ xUnit.net unit testing tool for the .NET Framework.xUnit.net includes support fo
           .Returns(new Product { Id = 42 });
           var controller = new Products2Controller(mockRepository.Object);`
 
-    // Act
-    IHttpActionResult actionResult = controller.Get(42);
-    var contentResult = actionResult as OkNegotiatedContentResult<Product>;
+          // Act
+          IHttpActionResult actionResult = controller.Get(42);
+          var contentResult = actionResult as OkNegotiatedContentResult<Product>;
 
-    // Assert
-    Assert.IsNotNull(contentResult);
-    Assert.IsNotNull(contentResult.Content);
-    Assert.AreEqual(42, contentResult.Content.Id);
-}
+           // Assert
+           Assert.IsNotNull(contentResult);
+           Assert.IsNotNull(contentResult.Content);
+           Assert.AreEqual(42, contentResult.Content.Id);
+      }
 
 route testing example: http://www.strathweb.com/2012/08/testing-routes-in-asp-net-web-api/
 mock using examples: https://github.com/Moq/moq4/wiki/Quickstart
