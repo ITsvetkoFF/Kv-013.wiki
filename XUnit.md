@@ -5,13 +5,16 @@ xUnit.net unit testing tool for the .NET Framework.xUnit.net includes support fo
 ***
 
 # Example
-`[Fact]
-public void GetReturnsProductWithSameId()
-{
-    // Arrange
-    var mockRepository = new Mock<IProductRepository>();
-    mockRepository.Setup(x => x.GetById(42)) //replace method from controller to avoid integration testing.Returns(new Product { Id = 42 });
-    var controller = new Products2Controller(mockRepository.Object);`
+
+
+     [Fact]
+     public void GetReturnsProductWithSameId()
+     {
+          // Arrange
+          var mockRepository = new Mock<IProductRepository>();
+          mockRepository.Setup(x => x.GetById(42)) //replace method from controller to avoid integration testing      
+          .Returns(new Product { Id = 42 });
+          var controller = new Products2Controller(mockRepository.Object);`
 
     // Act
     IHttpActionResult actionResult = controller.Get(42);
