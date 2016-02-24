@@ -4,4 +4,16 @@ Simple Injector has a carefully selected set of features in its core library to 
 Overview
 The goal of Simple Injector is to provide .NET application developers with an easy, flexible, and fast Inversion of Control library that promotes best practice to steer developers towards the pit of success.
 # Install
-Install-Package SimpleInjector
+The easiest way to get started is by installing the available NuGet packages
+> Install-Package SimpleInjector
+
+# Useful links
+[Documentation](https://simpleinjector.readthedocs.org/en/latest/index.html)
+
+[_Using Simple Injector_](https://simpleinjector.readthedocs.org/en/latest/using.html) will guide you through the Simple Injector basics.
+
+The [_Object Lifetime Management_](https://simpleinjector.readthedocs.org/en/latest/lifetimes.html) page explains how to configure lifestyles such as transient, singleton, and many others.
+
+See the [_Reference library_](https://simpleinjector.org/ReferenceLibrary/) for the complete API documentation.
+
+See the [_Integration Guide_](https://simpleinjector.readthedocs.org/en/latest/integration.html) for more information about how to integrate Simple Injector into your specific application framework.
