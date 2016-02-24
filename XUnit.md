@@ -26,6 +26,10 @@ xUnit.net unit testing tool for the .NET Framework.xUnit.net includes support fo
            Assert.AreEqual(42, contentResult.Content.Id);
       }
 
-route testing example: http://www.strathweb.com/2012/08/testing-routes-in-asp-net-web-api/
+***
+
+route testing example: http://www.strathweb.com/2012/08/testing-routes-in-asp-net-web-api/   
+
 mock using examples: https://github.com/Moq/moq4/wiki/Quickstart
+
 examples of all methods(get, post,put,delete): http://dotnetliberty.com/index.php/2015/12/14/asp-net-5-web-api-unit-testing/
