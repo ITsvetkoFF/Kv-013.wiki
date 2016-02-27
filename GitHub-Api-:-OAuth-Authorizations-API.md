@@ -9,6 +9,6 @@ All developers need to register their application before getting started. A regi
 GitHub's OAuth implementation supports the standard authorization code grant type. Developers should implement the web application flow described below to obtain an authorization code and then exchange it for a token. (The implicit grant type is not supported.)
 
 # Useful Links 
-* [git hub oAuth for ASP.NET](http://www.oauthforaspnet.com/providers/github/)
+* [GitHub oAuth for ASP.NET](http://www.oauthforaspnet.com/providers/github/)
 * [OAuth official GitHub API](https://developer.github.com/v3/oauth/)
 * [OAuth Wikipedia](https://en.wikipedia.org/wiki/OAuth)
