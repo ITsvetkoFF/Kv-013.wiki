@@ -2,9 +2,9 @@
 
 1. Install [Node.js](http://nodejs.org)
 2. Make sure that path to git executable is in your system PATH variable
-3. Install bower `npm install -g bower`
+3. Install bower, gulp and nodemon globaly `npm install -g bower gulp nodemon`
 4. go to /FrontEnd folder and run command line
-5. install NPM by a command `npm install`
+5. install bower dependencies run `npm install` (it will run `bower install` and install required front-end libraries)
 6. run frontend by command `gulp serve-dev`   
 
 ## Running HotTowel
