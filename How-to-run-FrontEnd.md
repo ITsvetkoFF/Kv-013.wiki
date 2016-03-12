@@ -1,6 +1,8 @@
 # How to run FrontEnd
 
 1. Install [Node.js](http://nodejs.org)
+2. Make sure that path to git executable is in your system PATH variable
+3  Install bower `npm install -g bower`
 2. go to /FrontEnd folder and run command line
 3. install NPM by a command `npm install`
 4. run frontend by command `gulp serve-dev`   
